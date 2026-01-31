@@ -13,5 +13,4 @@ public class MfaVerifyRequest {
     @NotBlank
     private String otp;
 
-
 }
