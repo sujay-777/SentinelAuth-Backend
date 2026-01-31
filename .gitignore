@@ -1,0 +1,147 @@
+# =========================
+# Help / Misc
+# =========================
+HELP.md
+
+# =========================
+# Build Output
+# =========================
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+.gradle/
+out/
+
+# =========================
+# IDEs
+# =========================
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+logs/
+tmp/
+temp/
+test-output/
+test-results/
+*.junit.xml
+coverage/
+*.coverage
+*.lcov
+
+# =========================
+# Java / JVM
+# =========================
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Spring Boot / Resources
+# =========================
+# Keep default configs, ignore only secrets / local overrides
+src/main/resources/application-local.properties
+src/main/resources/application-local.yml
+src/main/resources/application-secret.properties
+.springboot/
+
+# =========================
+# Database
+# =========================
+*.db
+*.sql
+*.h2.db
+
+# =========================
+# Docker
+# =========================
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.p12
+*.pem
+*.key
+*.jks
+keystore.jks
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Documentation
+# =========================
+_site/
+docs/_site/
+
+# =========================
+# Others / Optional
+# =========================
+postman.json
+postman_environment.json
+swagger-ui/
+openapi.json
+
+src/main/resources/application-local.properties
+src/main/resources/application-local.yml
+src/main/resources/application-secret.properties
